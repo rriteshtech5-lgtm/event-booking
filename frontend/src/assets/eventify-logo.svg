@@ -1,0 +1,49 @@
+<svg width="720" height="190" viewBox="0 0 720 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="brandGradient" x1="70" y1="25" x2="255" y2="156" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#28D9F7"/>
+      <stop offset="0.58" stop-color="#4F71FF"/>
+      <stop offset="1" stop-color="#A24CFF"/>
+    </linearGradient>
+    <linearGradient id="wordGradient" x1="300" y1="28" x2="675" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39D3F2"/>
+      <stop offset="0.5" stop-color="#4B7DFF"/>
+      <stop offset="1" stop-color="#AD5BFF"/>
+    </linearGradient>
+    <filter id="softGlow" x="0" y="0" width="720" height="190" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.1" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#softGlow)">
+    <path d="M45 44C45 31.8 54.8 22 67 22H242C254.2 22 264 31.8 264 44V66L289 79L264 92V114C264 126.2 254.2 136 242 136H67C54.8 136 45 126.2 45 114V44Z" fill="url(#brandGradient)"/>
+
+    <path d="M156 22H198L198 136H156L156 22Z" fill="#6C44F5" opacity="0.92"/>
+
+    <path d="M208 22L242 22C254.2 22 264 31.8 264 44V66L289 79L264 92V114C264 126.2 254.2 136 242 136H208V22Z" fill="#823DF5" opacity="0.85"/>
+
+    <rect x="78" y="46" width="74" height="54" rx="9" stroke="white" stroke-width="6" opacity="0.9"/>
+    <path d="M97 39V54M133 39V54" stroke="white" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+    <circle cx="97" cy="76" r="4" fill="white"/>
+    <circle cx="114" cy="76" r="4" fill="white"/>
+    <circle cx="131" cy="76" r="4" fill="white"/>
+    <circle cx="97" cy="90" r="4" fill="white"/>
+    <circle cx="114" cy="90" r="4" fill="white"/>
+
+    <path d="M171 44L182 52L171 60" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    <path d="M171 68L182 76L171 84" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+    <path d="M171 92L182 100L171 108" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+
+    <rect x="210" y="40" width="10" height="10" rx="2" fill="#BCA6FF"/>
+    <rect x="226" y="30" width="12" height="12" rx="2" fill="#8ED8FF"/>
+    <rect x="244" y="42" width="10" height="10" rx="2" fill="#BCA6FF"/>
+    <rect x="232" y="58" width="12" height="12" rx="2" fill="#A3B8FF"/>
+    <rect x="248" y="66" width="10" height="10" rx="2" fill="#8ED8FF"/>
+  </g>
+
+  <text x="314" y="118" fill="url(#wordGradient)" font-family="Plus Jakarta Sans, Inter, Segoe UI, Arial, sans-serif" font-size="94" font-weight="700">Eventify</text>
+</svg>

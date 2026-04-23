@@ -1,0 +1,24 @@
+<svg width="640" height="380" viewBox="0 0 640 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="concertBg" x1="40" y1="30" x2="590" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C1F4A"/>
+      <stop offset="0.6" stop-color="#1A2D67"/>
+      <stop offset="1" stop-color="#2A2D79"/>
+    </linearGradient>
+    <linearGradient id="concertGlow" x1="90" y1="40" x2="420" y2="310" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20D8FF"/>
+      <stop offset="1" stop-color="#9F58FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" rx="26" fill="url(#concertBg)"/>
+  <circle cx="110" cy="75" r="74" fill="#25D4F8" opacity="0.12"/>
+  <circle cx="540" cy="76" r="88" fill="#9A5AFF" opacity="0.14"/>
+  <rect x="0" y="280" width="640" height="100" fill="#0A173A"/>
+  <path d="M64 276L148 172L236 276H64Z" fill="url(#concertGlow)" opacity="0.7"/>
+  <path d="M236 276L320 146L404 276H236Z" fill="url(#concertGlow)" opacity="0.8"/>
+  <path d="M404 276L488 184L576 276H404Z" fill="url(#concertGlow)" opacity="0.65"/>
+  <rect x="276" y="112" width="88" height="166" rx="14" fill="#111A48"/>
+  <rect x="284" y="120" width="72" height="108" rx="10" fill="#1A2862"/>
+  <circle cx="320" cy="334" r="24" fill="#1D2E68"/>
+  <path d="M0 256C98 230 154 230 244 256C337 284 418 286 640 250V380H0V256Z" fill="#08102C" opacity="0.8"/>
+</svg>
